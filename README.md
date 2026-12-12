@@ -22,7 +22,7 @@ Open `http://127.0.0.1:8000` in a browser. `index.html` contains the content; `s
 
 Recent figures include `images/lambda0.webp`, `images/egoalign.webp`, and `images/past-as-state.webp`. The λ₀ thumbnail shows the HumanVerse panel from Figure 1 on page 1 of [the report](https://arxiv.org/pdf/2610.18950); it links to the complete figure in `images/lambda0-overview.webp`. EgoAlign links to `images/egoalign-pipeline.webp` for its full diagram.
 
-LAM-Talker is checked against the latest supplied `TOG25_LAM_talker__Copy_.pdf`, titled “LAM-Talker: Large Avatar Model for One-shot Interactive 3D Talking Avatar Running on Cross Platforms.” Yuan Dong and Yisheng He are marked as corresponding authors on the homepage. Figure 1 on page 1 is unchanged from the earlier draft: `images/lam-talker.webp` shows the rendered avatars and mobile dialogue panel, while `images/lam-talker-overview.webp` preserves the complete figure. The draft PDF is not included. Paper link: [ACM Digital Library](https://dl.acm.org/doi/abs/10.1145/3872757). Add a project link once verified for the ACM TOG version.
+LAM-Talker uses the title and author order shown in the supplied ACM screenshot, with Xiaodan Ye second and Peihao Li third. Yuan Dong and Yisheng He are marked as corresponding authors on the homepage. The figures come from Figure 1 on page 1 of the supplied `TOG25_LAM_talker__Copy_.pdf`: `images/lam-talker.webp` shows the rendered avatars and mobile dialogue panel, while `images/lam-talker-overview.webp` preserves the complete figure. The draft PDF is not included. Paper link: [ACM Digital Library](https://dl.acm.org/doi/abs/10.1145/3872757). Add a project link once verified for the ACM TOG version.
 
 ## Regenerating older thumbnails
 
